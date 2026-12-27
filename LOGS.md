@@ -1,0 +1,26 @@
+
+# Logs
+
+26/12/2026 
+
+- Opened a repo for organizing CAD files for now and keeping logs. Feels a bit finnicky but hopefully worth it
+
+21/12/2026 
+
+-  Discovered that using Fusion STL exports are actually way higher fidelity than Blender STLs. I don't need to tighten brackets by 0.15mm anymore! I wish I learned this earlier
+
+- Made MR105 bearing components (no longer dimensions +/- 0.15mm)
+
+19/12/2026
+
+- 608 and 629 bearings arrived. Realized that these are way too big to fit in fingers... 
+
+- Scrapped 608, 629, 625 from design. Investigating MR105-2RS instead (5 x 10 x 4 mm)
+
+18/12/2026
+
+- Developed tolerance-aware bracket dimensions for 629, 625 bearings 
+
+17/12/2026
+
+-  Developed tolerance-aware bracket dimensions for 608 (2RS) bearing (8.15 inner pillar, 21.85 outer bracket)
