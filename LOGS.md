@@ -9,6 +9,8 @@
 
 - Successfully replaced the previous mr105 models in /cad/constants with Fusion-pushed ones! I think I have the hang of this now
 
+- Technically it is the 28th now. Shrunk the length of index_proxima while developing its hinge "receiver" side. Also finished reviewing basic linear algebra, including matrix linear transformations and matrix multiplication!
+
 26/12/2026 
 
 - Opened a repo for organizing CAD files for now and keeping logs. Feels a bit finnicky but hopefully worth it
