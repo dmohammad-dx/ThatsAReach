@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27 19:30:43 - mr105_component
+- **Branch:** `main`
+- **Commit Message:** "Uploading mr105_component (via FusionToGitHub again)"
+- **Files Updated:**
+  - `cad/constants/mr105_component.stl`
+
+---
+
 ## 2026-12-27 19:26:54 - mr105_bearing
 - **Branch:** `main`
 - **Commit Message:** "Uploading mr105 bearing via FusionToGitHub"
