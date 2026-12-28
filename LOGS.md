@@ -1,6 +1,10 @@
 
 # Logs
 
+27/12/2026
+
+- Setting up and learning to use Fusion Add-In "FusionToGitHub" for pushing design updates to this repo
+
 26/12/2026 
 
 - Opened a repo for organizing CAD files for now and keeping logs. Feels a bit finnicky but hopefully worth it
