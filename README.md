@@ -3,6 +3,8 @@ Extended 27-DOF robotic arm with fully articulated 5-finger anthropomorphic hand
 
 6-DOF arm (shoulder/"base" joint, elbow, wrist) attached to 6-DOF hand (1-DOF tendon index, middle, ring, pinky plus 2-DOF for thumb-opposition)
 
+Immediate goal is to record actual servo movement data and compare actual transformations to where each servo should actually be, and overlaying this data atop each other to show sim-to-real gap understanding. Not yet sure whether to use MATLAB or NumPy/Matplotlib for this- MATLAB and Simulink seem to be used more in some university research while the Python libraries are more industry-standardized
+
 Current satisfactory "end" goal of project - using camera input (depth camera?) to locate objects, move to and _pick them up_, and deposit them in a sought-after basket nearby. I also want to rig it to a rover after that to make it mobile
 
 
