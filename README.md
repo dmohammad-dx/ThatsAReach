@@ -3,7 +3,7 @@ Extended 27-DOF robotic arm with fully articulated 5-finger anthropomorphic hand
 
 6-DOF arm (shoulder/"base" joint, elbow, wrist) attached to 6-DOF hand (1-DOF tendon index, middle, ring, pinky plus 2-DOF for thumb-opposition)
 
-Current satisfactory "end" goal of project - 
+Current satisfactory "end" goal of project - using camera input (depth camera?) to locate objects, move to and _pick them up_, and deposit them in a sought-after basket nearby. I also want to rig it to a rover after that to make it mobile
 
 
 Minimum goals by 01/08/2027:
