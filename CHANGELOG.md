@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27 20:29:46 - index_proxima
+- **Branch:** `main`
+- **Commit Message:** "Updating CAD"
+- **Files Updated:**
+  - `cad/index_proxima.stl`
+
+---
+
 ## 2026-12-27 19:30:43 - mr105_component
 - **Branch:** `main`
 - **Commit Message:** "Uploading mr105_component (via FusionToGitHub again)"
