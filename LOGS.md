@@ -7,6 +7,8 @@
 
 - It appears that when pushing via Fusion, a "CHANGELOG.md" appears that automatically describes the details of the push. Now this conflicts with the name of this "LOGS" file...
 
+- Successfully replaced the previous mr105 models in /cad/constants with Fusion-pushed ones! I think I have the hang of this now
+
 26/12/2026 
 
 - Opened a repo for organizing CAD files for now and keeping logs. Feels a bit finnicky but hopefully worth it
