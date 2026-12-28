@@ -5,3 +5,6 @@
 /cad : Arm and finger segment files, actuator mounts, shapes that "change"
 
 /cad/constants : Measured component files for "constant" shapes such as bearings in joints
+
+"Proxima," "Middle," and "Distal" refer to the specific finger's segment. The "Proxima" segment refers to the finger segment closest to the palm, while the "Distal" segment is the "fingertip" segment.
+
