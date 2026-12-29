@@ -1,6 +1,10 @@
 
 # Logs
 
+28/12/2026
+
+- Reading Modern Robotics chapters 1-4 
+
 27/12/2026
 
 - Setting up and learning to use Fusion Add-In "FusionToGitHub" for pushing design updates to this repo
