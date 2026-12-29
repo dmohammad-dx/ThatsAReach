@@ -3,7 +3,11 @@
 
 28/12/2026
 
-- Reading Modern Robotics chapters 1-4 
+- Reading Modern Robotics chapters 3-4
+
+- I'm starting from Chapter 1 now instead, I want to avoid hiccups when I see terms I don't yet understand
+
+- Routine logs might come a bit slower. I'm starting to really enjoy understanding the math modelling such iconic systems in robotics. I have more questions though and I want to answer them as I continue to work on this application...
 
 27/12/2026
 
