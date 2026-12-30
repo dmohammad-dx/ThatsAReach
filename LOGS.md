@@ -1,6 +1,12 @@
 
 # Logs
 
+29/12/2026
+
+- Continued reading Modern Robotics
+
+- Developed brackets for sts3215 servos (arm servos)
+
 28/12/2026
 
 - Reading Modern Robotics chapters 3-4
