@@ -2,9 +2,9 @@
 # Collection of CAD components
 
 
-/cad : Arm and finger segment files, actuator mounts, shapes that "change"
+/cad : Arm and finger segment files, actuator mounts, brackets- shapes that "change"
 
-/cad/constants : Measured component files for "constant" shapes such as bearings in joints
+/cad/foundational : Measured component files for "constant" shapes such as bearings in joints
 
 The designWorkspace.stl shows a 3D render of whatever component I have worked on most recently
 
