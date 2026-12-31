@@ -1,6 +1,10 @@
 
 # Logs
 
+30/12/2026
+
+- Learning to address and daisy chain multiple sts3215 motors along a single UART bus. This feels quite a step up from your typical mg90s servos
+
 29/12/2026
 
 - Continued reading Modern Robotics
