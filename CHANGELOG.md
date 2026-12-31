@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-31 17:52:27 - designWorkspace
+- **Branch:** `main`
+- **Commit Message:** "Cut drop hole for base servo"
+- **Files Updated:**
+  - `cad/designWorkspace.stl`
+
+---
+
 ## 2026-12-31 03:27:47 - designWorkspace
 - **Branch:** `main`
 - **Commit Message:** "Recent additions to repo CAD in designWorkspace"
