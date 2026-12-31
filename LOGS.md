@@ -1,9 +1,19 @@
 
 # Logs
 
+31/12/2026
+
+- Working on base mount for first sts3215 motor (As always, progress is visible in the STL files in the repo whenever I push changes. See baseServoMount and designWorkspace)
+
+Requires: 
+
+- Clearance below it so the connector can link
+
+- Opening for routing a daisy-chained connection to the complementary "bending" joint servo
+
 30/12/2026
 
-- Learning to address and daisy chain multiple sts3215 motors along a single UART bus. This feels quite a step up from your typical mg90s servos
+- Learning to address and daisy-chain multiple sts3215 motors along a single UART bus. This feels quite a step up from your typical mg90s servos
 
 29/12/2026
 
