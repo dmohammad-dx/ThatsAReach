@@ -9,7 +9,7 @@ Requires:
 
 - Clearance below it so the connector can link (done)
 
-- Opening for routing a daisy-chained connection to the complementary "bending" joint servo
+- Opening for routing a daisy-chained connection to the complementary "bending" joint servo (in progress after testing preliminary code)
 
 30/12/2026
 
