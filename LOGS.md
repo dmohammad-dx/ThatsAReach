@@ -5,6 +5,8 @@
 
 - Set up firmware
 
+- Assigned IDs to 2 different STS3215 motors
+
 31/12/2026
 
 - Working on base mount for first sts3215 motor (As always, progress is visible in the STL files in the repo whenever I push changes. See baseServoMount and designWorkspace)
@@ -14,6 +16,8 @@ Requires:
 - Clearance below it so the connector can link (done)
 
 - Opening for routing a daisy-chained connection to the complementary "bending" joint servo (in progress after testing preliminary code)
+
+- Wide heavy base with all-around inward bottom edge for desk clamping
 
 30/12/2026
 
