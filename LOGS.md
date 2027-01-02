@@ -7,7 +7,7 @@
 
 - Assigned IDs to 2 different STS3215 motors
 
-- Struggling a lot with scaling components in Fusion. Components have both bodies and sketches, and trying to scale both creates really unexpected behaviour
+- Struggling a lot with scaling components in Fusion. Components have both bodies and sketches, and trying to scale both creates really unexpected behaviour. The root issue was that I uploaded a physically large STL file and began working with it before scaling it down first, resulting in needing to scale down various cross-referencing components later. I will get around this next time by making sure imported STLs are the correct real-world dimensions and not 10x what will be printed before sketching atop them
 
 31/12/2026
 
