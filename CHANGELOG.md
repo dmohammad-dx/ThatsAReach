@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-01 22:18:27 - designWorkspace
+- **Branch:** `main`
+- **Commit Message:** "Designing base mount"
+- **Files Updated:**
+  - `cad/designWorkspace.stl`
+
+---
+
 ## 2026-12-31 17:52:27 - designWorkspace
 - **Branch:** `main`
 - **Commit Message:** "Cut drop hole for base servo"
