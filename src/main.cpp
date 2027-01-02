@@ -15,24 +15,24 @@ void setup() {
   st.pSerial = &Serial1;
   delay(500);
 
-  // Ping ID 1 to verify communication
-  int id = st.Ping(1);
-  if (id != -1) {
-    Serial.printf("Servo detected at ID: %d\n", id);
-  } else {
-    Serial.println("Ping failed. Check 12V barrel power and ID.");
-  }
+  // st.unLockEprom(1);
+  // st.writeByte(1, 5, 2); // give servo of ID 1 the new ID 2 
+  // st.LockEprom(2);
+  // Serial.println ("Servo ID changed to 2");
+
 }
 
 void loop() {
   // WritePosEx(ID, Position [0-4095], Speed [steps/s], Acceleration [0-254])
   // 2048 is center (180°), 1024 is 90°, 3072 is 270°
-  st.WritePosEx(1, 2048, 1500, 50);
+  st.WritePosEx(1, 0, 1500, 50);
+  st.WritePosEx(2, 2048, 1500, 50);
   delay(10000);
 
   st.WritePosEx(1, 2048, 1500, 50);  //"conventional" center position- even number of steps but 2048 is considered center
   delay(3000);
 
-  st.WritePosEx(1, 2048, 1500, 50);
+  st.WritePosEx(1, 4095, 1500, 50);
+  st.WritePosEx(2, 0, 1500, 50);
   delay(15000);
 }
