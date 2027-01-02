@@ -7,6 +7,8 @@
 
 - Assigned IDs to 2 different STS3215 motors
 
+- Struggling a lot with scaling components in Fusion. Components have both bodies and sketches, and trying to scale both creates really unexpected behaviour
+
 31/12/2026
 
 - Working on base mount for first sts3215 motor (As always, progress is visible in the STL files in the repo whenever I push changes. See baseServoMount and designWorkspace)
