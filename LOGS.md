@@ -1,6 +1,10 @@
 
 # Logs
 
+01/01/2027
+
+- Set up firmware
+
 31/12/2026
 
 - Working on base mount for first sts3215 motor (As always, progress is visible in the STL files in the repo whenever I push changes. See baseServoMount and designWorkspace)
